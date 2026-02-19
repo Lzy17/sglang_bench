@@ -1,0 +1,14 @@
+router:
+  host: 10.24.16.113
+  port: 30028
+
+prefill_nodes:
+  - ip: 10.24.16.113
+    port: 30025
+
+decode_nodes:
+  - ip: 10.24.16.115
+    port: 30025
+  - ip: 10.24.16.116
+    port: 30025
+
